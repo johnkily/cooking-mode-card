@@ -12,13 +12,17 @@ No helpers, no scripts, no other cards.
 
 ⭐ *Like it? A star on GitHub helps other people find the card.*
 
+> **🧪 Testers wanted:** The card is brand new, and so far I've only tried it on my own Android phone. Cook a dish with it and [tell me how it went](https://github.com/johnkily/cooking-mode-card/issues/new?title=Test%20report%3A%20&body=Device%20%28e.g.%20Pixel%208%2C%20iPad%29%3A%20%0AApp%20or%20browser%3A%20%0AHome%20Assistant%20version%3A%20%0A%0ADoes%20the%20screen%20stay%20on%3F%20%0AIs%20the%20timer%20loud%20enough%3F%20%0ADoes%20swiping%20work%3F%20%0A%0AWhat%20got%20in%20the%20way%20or%20was%20missing%3F%20%0A), the form is already prepared. Even a short “works” with your device helps, especially for tablets, iPhone and iPad.
+
 ## Installation
 
 ### Marketplace (formerly HACS)
 
 [![Open in the Marketplace](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=johnkily&repository=cooking-mode-card&category=plugin)
 
-Download it and reload the browser or app.
+1. Click the button. The first time, confirm the notice about community items.
+2. **Connect GitHub:** Home Assistant asks for this with cards that aren't in the official list yet. You need a free GitHub account and enter the code shown once. Then click the button again.
+3. **Install**, then **Reload**.
 
 ### Manual
 
@@ -28,7 +32,7 @@ Download it and reload the browser or app.
 
 ## Setup
 
-*Add card*, search for **Cooking Mode** and pick the list with your dishes.
+*Add card*, switch to *By card*, search for **Cooking Mode** and pick the list with your dishes.
 
 ```yaml
 type: custom:cooking-mode-card

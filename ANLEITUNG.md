@@ -8,17 +8,23 @@ Die Karte zeigt ein Rezept aus einer To-do-Liste groß auf dem Handy oder Tablet
 
 <p align="center"><img src="images/karte.png" alt="Karte im Dashboard mit dem Gericht von heute" width="32%"> <img src="images/start.png" alt="Zutaten zum Abhaken" width="32%"> <img src="images/schritt.png" alt="Schritt mit zwei laufenden Timern" width="32%"></p>
 
+> **🧪 Tester gesucht:** Die Karte ist noch ganz neu, und ausprobiert habe ich sie bisher nur auf meinem eigenen Android-Handy. Koch gerne mal ein Gericht damit und [schreib mir, wie es lief](https://github.com/johnkily/cooking-mode-card/issues/new?title=Testbericht%3A%20&body=Ger%C3%A4t%20%28z.%20B.%20Pixel%208%2C%20iPad%29%3A%20%0AApp%20oder%20Browser%3A%20%0AHome-Assistant-Version%3A%20%0A%0ABleibt%20das%20Display%20an%3F%20%0AIst%20der%20Timer%20laut%20genug%3F%20%0AKlappt%20das%20Wischen%3F%20%0A%0AWas%20hat%20gest%C3%B6rt%20oder%20gefehlt%3F%20%0A). Das Formular ist schon vorbereitet. Auch ein kurzes „läuft“ mit deinem Gerät hilft mir weiter, besonders bei Tablets, iPhone und iPad.
+
 ## 1. Karte installieren
 
 [![Im Marketplace öffnen](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=johnkily&repository=cooking-mode-card&category=plugin)
 
-Über den Knopf öffnet sich die Karte im **Marketplace** (früher HACS). Herunterladen, danach Browser oder App neu laden.
+Über den Knopf öffnet sich die Karte im **Marketplace** (früher HACS).
+
+1. Auf den Knopf tippen. Beim ersten Mal den Hinweis zu Erweiterungen aus der Community bestätigen.
+2. **GitHub verbinden:** Das verlangt Home Assistant bei Karten, die noch nicht in der offiziellen Liste stehen. Du brauchst ein kostenloses GitHub-Konto und gibst dort einmal den angezeigten Code ein. Danach noch mal auf den Knopf tippen.
+3. **Installieren**, danach **Neu laden**.
 
 **Ohne Marketplace:** [`cooking-mode-card.js`](cooking-mode-card.js) herunterladen und nach `/config/www/` legen. Unter *Einstellungen → Dashboards → ⋮ → Ressourcen* die Adresse `/local/cooking-mode-card.js?v=1` als *JavaScript-Modul* eintragen.
 
 ## 2. Karte einfügen
 
-Im Dashboard *Karte hinzufügen*, nach **Cooking Mode** suchen und die Liste mit deinen Gerichten auswählen.
+Im Dashboard *Karte hinzufügen*, oben auf *Nach Karte* wechseln, nach **Cooking Mode** suchen und die Liste mit deinen Gerichten auswählen.
 
 ```yaml
 type: custom:cooking-mode-card
