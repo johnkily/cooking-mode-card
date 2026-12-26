@@ -14,7 +14,7 @@
  *
  * MIT-Lizenz
  */
-const KM_VERSION = "1.0.0";
+const KM_VERSION = "1.0.1";
 const KM_SPEICHER = "cooking_mode_card";
 const KM_TEXTE = {
   de: { titel: "Kochmodus", heute: "Heute", morgen: "Morgen", kochen: "Kochen", weiterkochen: (n) => `Weiter bei Schritt ${n}`, andere: "Anderes Gericht", weniger: "Weniger zeigen", leer: "Kein Gericht mit Rezept in der Liste.",
@@ -272,10 +272,10 @@ const kmKoch = {
   },
 };
 const KM_FARBE = "--km:var(--cooking-mode-color,#f0a02e);--km-text:#241703;";
-const KM_VOLL = `:host{all:initial}*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+const KM_VOLL = `:host{all:initial}*{box-sizing:border-box;touch-action:pan-y;-webkit-tap-highlight-color:transparent}
 .voll{${KM_FARBE}position:fixed;inset:0;z-index:1000;display:flex;flex-direction:column;gap:12px;padding:calc(14px + env(safe-area-inset-top,0px)) 18px calc(14px + env(safe-area-inset-bottom,0px));
- background:var(--primary-background-color,#fafafa);color:var(--primary-text-color,#212121);font-family:var(--ha-font-family-body,Roboto,system-ui,sans-serif);touch-action:manipulation;user-select:none;-webkit-user-select:none}
-button{font:inherit;color:inherit;border:0;cursor:pointer;background:none;touch-action:manipulation}button:focus-visible{outline:3px solid var(--km);outline-offset:2px}
+ background:var(--primary-background-color,#fafafa);color:var(--primary-text-color,#212121);font-family:var(--ha-font-family-body,Roboto,system-ui,sans-serif);user-select:none;-webkit-user-select:none}
+button{font:inherit;color:inherit;border:0;cursor:pointer;background:none;}button:focus-visible{outline:3px solid var(--km);outline-offset:2px}
 header{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}h1{margin:0;font-size:24px;line-height:1.2;font-weight:700}header p{margin:4px 0 0;font-size:16px;color:var(--secondary-text-color,#727272)}
 .zu{flex:none;width:52px;height:52px;border-radius:50%;display:grid;place-items:center;background:var(--secondary-background-color,#e5e5e5)}
 .punkte{display:flex;gap:6px}.punkte i{flex:1;height:7px;border-radius:4px;background:var(--divider-color,#ddd)}.punkte .war{background:var(--km);opacity:.5}.punkte .ist{background:var(--km)}
