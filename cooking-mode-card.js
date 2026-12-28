@@ -14,7 +14,7 @@
  *
  * MIT-Lizenz
  */
-const KM_VERSION = "1.0.1";
+const KM_VERSION = "1.0.2";
 const KM_SPEICHER = "cooking_mode_card";
 const KM_TEXTE = {
   de: { titel: "Kochmodus", heute: "Heute", morgen: "Morgen", kochen: "Kochen", weiterkochen: (n) => `Weiter bei Schritt ${n}`, andere: "Anderes Gericht", weniger: "Weniger zeigen", leer: "Kein Gericht mit Rezept in der Liste.",
@@ -273,7 +273,7 @@ const kmKoch = {
 };
 const KM_FARBE = "--km:var(--cooking-mode-color,#f0a02e);--km-text:#241703;";
 const KM_VOLL = `:host{all:initial}*{box-sizing:border-box;touch-action:pan-y;-webkit-tap-highlight-color:transparent}
-.voll{${KM_FARBE}position:fixed;inset:0;z-index:1000;display:flex;flex-direction:column;gap:12px;padding:calc(14px + env(safe-area-inset-top,0px)) 18px calc(14px + env(safe-area-inset-bottom,0px));
+.voll{${KM_FARBE}position:fixed;inset:0;z-index:1000;display:flex;flex-direction:column;gap:12px;--so:var(--safe-area-inset-top,env(safe-area-inset-top,0px));--su:var(--safe-area-inset-bottom,env(safe-area-inset-bottom,0px));--sl:var(--safe-area-inset-left,env(safe-area-inset-left,0px));--sr:var(--safe-area-inset-right,env(safe-area-inset-right,0px));padding:calc(14px + var(--so)) calc(18px + var(--sr)) calc(14px + var(--su)) calc(18px + var(--sl));
  background:var(--primary-background-color,#fafafa);color:var(--primary-text-color,#212121);font-family:var(--ha-font-family-body,Roboto,system-ui,sans-serif);user-select:none;-webkit-user-select:none}
 button{font:inherit;color:inherit;border:0;cursor:pointer;background:none;}button:focus-visible{outline:3px solid var(--km);outline-offset:2px}
 header{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}h1{margin:0;font-size:24px;line-height:1.2;font-weight:700}header p{margin:4px 0 0;font-size:16px;color:var(--secondary-text-color,#727272)}
@@ -293,8 +293,8 @@ main{flex:1;min-height:0;display:flex;flex-direction:column;gap:12px}.rollt{over
 footer{display:grid;grid-template-columns:1fr 1.6fr;gap:12px}footer button{display:flex;align-items:center;justify-content:center;gap:6px;min-height:72px;border-radius:22px;font-size:22px;font-weight:700;background:var(--secondary-background-color,#e5e5e5)}
 footer button:disabled{opacity:.35}footer .haupt{background:var(--km);color:var(--km-text)}
 @media (orientation:landscape){main{flex-direction:row-reverse}.schritt{flex:2 1 0}.zutaten,.anfang .zutaten{flex:1 1 0}.anfang .schritt{flex:1.4 1 0}}
-@media (min-width:900px) and (min-height:560px){.voll{padding-left:28px;padding-right:28px}h1{font-size:32px}.text{font-size:38px}.text.lang{font-size:30px}.schritt{padding:26px 32px}}
-@media (orientation:landscape) and (max-height:480px){.voll{gap:8px;padding-top:8px;padding-bottom:8px}h1{font-size:19px;display:inline;margin-right:10px}header p{display:inline}.zu{width:44px;height:44px;margin:-2px 0}.text{font-size:22px}.text.lang{font-size:19px}.neu{margin-top:12px}.schritt{padding:12px 16px}footer button{min-height:54px;font-size:19px}.pille,.start{min-height:44px;font-size:17px}}`;
+@media (min-width:900px) and (min-height:560px){.voll{padding-left:calc(28px + var(--sl));padding-right:calc(28px + var(--sr))}h1{font-size:32px}.text{font-size:38px}.text.lang{font-size:30px}.schritt{padding:26px 32px}}
+@media (orientation:landscape) and (max-height:480px){.voll{gap:8px;padding-top:calc(8px + var(--so));padding-bottom:calc(8px + var(--su))}h1{font-size:19px;display:inline;margin-right:10px}header p{display:inline}.zu{width:44px;height:44px;margin:-2px 0}.text{font-size:22px}.text.lang{font-size:19px}.neu{margin-top:12px}.schritt{padding:12px 16px}footer button{min-height:54px;font-size:19px}.pille,.start{min-height:44px;font-size:17px}}`;
 
 class CookingModeCard extends HTMLElement {
   setConfig(c) {
